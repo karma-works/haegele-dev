@@ -17,6 +17,22 @@
     "featured": true
   },
   {
+    "id": "proj-gluetiful",
+    "hash": "glu3t1f",
+    "title": "Gluetiful",
+    "description": "Printable 3D paper craft templates where probabilistic AI meets a deterministic 2D unfolding pipeline — because image models can’t keep flaps and fold lines aligned in 3D. Through Claude and ChatGPT plugins (via MCP) or directly on gluetiful.com, AI turns ideas into structured model specs, while a Go engine validates seams, fold geometry, and glue tabs, renders a 3D preview, and outputs print-ready A4 PDFs.",
+    "tags": [
+      "Go",
+      "MCP",
+      "Claude & ChatGPT",
+      "Papercraft"
+    ],
+    "date": "2026-12",
+    "link": "https://gluetiful.com/",
+    "status": "active",
+    "image": "/assets/projects/gluetiful.webp"
+  },
+  {
     "id": "proj-live-notes",
     "hash": "l1v3nts",
     "title": "Live Notes",
